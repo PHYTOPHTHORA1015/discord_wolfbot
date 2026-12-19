@@ -388,7 +388,7 @@ class ReSubmitModal(discord.ui.Modal, title="你的性癖重複了"):
     word_input = discord.ui.TextInput(
         label="請重新輸入一個性癖",
         min_length=1,
-        max_length=20,
+        max_length=200,
     )
 
     def __init__(self, game: GameSession):
